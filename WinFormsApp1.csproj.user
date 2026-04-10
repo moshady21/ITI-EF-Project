@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="PL\dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Attendance\AttendanceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\CourseSession\CourseSessionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Courses\CoursesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Department\DepartmentDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Department\DepartmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Instructors\InstructorDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Instructors\InstructorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Reports\ReportsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Students\StudentDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PL\NavigationForms\Students\StudentsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
